@@ -1,1 +1,4 @@
-Welcome to the kiunit wiki!
+Development plans for KiUnit
+============================
+
+[[Design Goals|Design Goals]]
