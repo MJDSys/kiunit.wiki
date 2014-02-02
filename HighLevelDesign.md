@@ -7,4 +7,4 @@ There are a few separate pieces to the whole system to make it work:
 
 Master Watcher
 --------------
-To start, whenever configuration changes, master watcher will effictevely restart, restarting all process as well.  This avoids the harder incremental change approach.  Eventually this fake restart should be removed.  Note the master watcher will not actually quit or exec(3) in this case.  It will if 
+To start, whenever configuration changes, master watcher will effictevely restart, restarting all process as well.  This avoids the harder incremental change approach.  Eventually this fake restart should be removed.
